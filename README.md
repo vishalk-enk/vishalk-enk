@@ -11,7 +11,7 @@
 <p align="center" style="color:#EAEAEA; font-size:17px;">
   I'm a passionate <b style="color:#00F2FE;">.NET Software Developer</b> focused on building secure, high-performance, and scalable web applications.<br>
   I specialize in <b style="color:#00F2FE;">C#, ASP.NET, ADO.NET, and SQL Server</b>, delivering clean and efficient backend architectures.<br>
-  A <b>B.Tech (Electrical & Electronics)</b> graduate from <b>NIET (AKTU)</b>, I discovered my passion for programming early on.<br>
+  A <b>B.E (Information Technology)</b> graduate from <b>GHRIET(PUNE University)</b>, I discovered my passion for programming early on.<br>
   I’ve contributed to projects like <b>BOOM, T-Mobile,</b> and <b>WIFLY Management Portal</b>, optimizing APIs and backend logic.<br>
   My expertise includes <b>RESTful API design, database optimization, and production support</b> with zero downtime.<br>
   Proficient in <b>Visual Studio, SSMS, Git, and Postman</b> with front-end experience in <b>HTML, CSS, JS, and Bootstrap</b>.<br>
