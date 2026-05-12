@@ -40,7 +40,7 @@
   <i style="color:#00F2FE;">
 
 ### ⚡ Fun Fact
-I started with Electrical Engineering but found my true passion in writing code that powers the digital world!
+I chose Information Technology Engineering, but debugging and API integrations turned into my favorite daily challenge.
 </i>
 </div>
 </br>
